@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing UX Pastel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">UX Pastel</div>
+      <div class="nav-links">
+        <a href="#intro">Inicio</a>
+        <a href="#nielsen">Nielsen</a>
+        <a href="#cooper">Cooper</a>
+        <a href="#krug">Krug</a>
+      </div>
+    </nav>
+
+    <section id="intro" class="hero-content">
+      <span class="badge">Landing educativa</span>
+      <h1>Usabilidad y experiencia de usuario</h1>
+      <p>
+        Esta landing explica de forma visual y sencilla los aportes de
+        <strong>Jakob Nielsen</strong>, <strong>Alan Cooper</strong> y
+        <strong>Steve Krug</strong>, tres referentes súper importantes en el mundo del UX.
+      </p>
+      <div class="hero-buttons">
+        <a href="#nielsen" class="btn btn-primary">Ver temas</a>
+        <button id="openModal" class="btn btn-secondary">¿Qué es UX?</button>
+      </div>
+    </section>
+  </header>
+
+  <main class="main-content">
+    <section id="nielsen" class="topic-section pastel-pink">
+      <div class="topic-image">
+        <img src="assets/jakob-nielsen.png" alt="Jakob Nielsen">
+      </div>
+      <div class="topic-text">
+        <span class="topic-tag">Tema 1</span>
+        <h2>Jakob Nielsen</h2>
+        <p class="subtitle">Usabilidad web y heurísticas</p>
+        <p>
+          Jakob Nielsen es uno de los autores más reconocidos en usabilidad web.
+          Su trabajo se enfoca en ayudar a que las interfaces sean claras,
+          eficientes y fáciles de entender para cualquier usuario.
+        </p>
+        <h3>Aportes principales</h3>
+        <ul>
+          <li>Creó las <strong>10 heurísticas de usabilidad</strong>.</li>
+          <li>Promovió la visibilidad del estado del sistema.</li>
+          <li>Defendió la consistencia y la prevención de errores.</li>
+          <li>Impulsó interfaces sencillas e intuitivas.</li>
+        </ul>
+        <button class="detail-btn" data-expert="nielsen">Ver explicación ampliada</button>
+      </div>
+    </section>
+
+    <section id="cooper" class="topic-section pastel-lavender">
+      <div class="topic-image">
+        <img src="assets/alan-cooper.png" alt="Alan Cooper">
+      </div>
+      <div class="topic-text">
+        <span class="topic-tag">Tema 2</span>
+        <h2>Alan Cooper</h2>
+        <p class="subtitle">Diseño de interacción y personas</p>
+        <p>
+          Alan Cooper es conocido por su aporte al diseño de interacción.
+          Su visión se centra en diseñar pensando primero en las personas,
+          sus metas y sus necesidades reales.
+        </p>
+        <h3>Aportes principales</h3>
+        <ul>
+          <li>Popularizó el uso de <strong>personas</strong> en diseño.</li>
+          <li>Impulsó el diseño centrado en objetivos del usuario.</li>
+          <li>Ayudó a que los productos fueran más humanos y funcionales.</li>
+          <li>Enseñó a priorizar necesidades antes que funciones innecesarias.</li>
+        </ul>
+        <button class="detail-btn" data-expert="cooper">Ver explicación ampliada</button>
+      </div>
+    </section>
+
+    <section id="krug" class="topic-section pastel-mint">
+      <div class="topic-image">
+        <img src="assets/steve-krug-book.png" alt="Libro Don't Make Me Think de Steve Krug">
+      </div>
+      <div class="topic-text">
+        <span class="topic-tag">Tema 3</span>
+        <h2>Steve Krug</h2>
+        <p class="subtitle">Simplicidad, navegación y claridad</p>
+        <p>
+          Steve Krug hizo famoso el principio
+          <strong>“Don't Make Me Think”</strong>, que propone que una interfaz
+          debe ser tan clara que el usuario no tenga que detenerse a pensar qué hacer.
+        </p>
+        <h3>Aportes principales</h3>
+        <ul>
+          <li>Defendió la navegación intuitiva.</li>
+          <li>Explicó la importancia de la claridad visual.</li>
+          <li>Promovió contenido fácil de escanear.</li>
+          <li>Recomendó hacer pruebas de usabilidad simples y frecuentes.</li>
+        </ul>
+        <button class="detail-btn" data-expert="krug">Ver explicación ampliada</button>
+      </div>
+    </section>
+
+    <section class="summary-section">
+      <h2>Resumen final</h2>
+      <p>
+        Los tres autores coinciden en algo: una buena experiencia de usuario no se trata
+        solo de diseño bonito, sino de que todo sea claro, fácil y útil para las personas.
+      </p>
+      <button id="scrollTopBtn" class="btn btn-primary">Volver arriba</button>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn">&times;</button>
+      <h2>¿Qué es UX?</h2>
+      <p>
+        UX significa <strong>User Experience</strong> o experiencia de usuario.
+        Es la forma en que una persona percibe una página, aplicación o sistema digital.
+        Si es fácil de usar, entender y navegar, entonces el UX va por buen camino.
+      </p>
+    </div>
+  </div>
+
+  <div id="detailPanel" class="detail-panel hidden">
+    <div class="detail-header">
+      <h3 id="detailTitle"></h3>
+      <button id="closeDetail" class="close-btn small">&times;</button>
+    </div>
+    <p id="detailText"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
